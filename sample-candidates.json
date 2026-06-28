@@ -1,0 +1,262 @@
+{
+  "candidates": [
+    {
+      "id": "c1",
+      "name": "Alice Zhang",
+      "avatar": "👩🏻‍💻",
+      "headline": "Senior ML Engineer | Search & Recommendations",
+      "summary": "Machine learning engineer with 6 years of experience building search and recommendation systems at scale. Expert in PyTorch, transformers, and vector databases.",
+      "currentTitle": "Senior ML Engineer",
+      "currentCompany": "Pinterest",
+      "companySize": "1000-5000",
+      "industry": "Social Media",
+      "yearsOfExperience": 6,
+      "location": "San Francisco, CA",
+      "workHistory": [
+        {
+          "company": "Pinterest",
+          "title": "Senior ML Engineer",
+          "duration": "2021 - Present",
+          "durationMonths": 36,
+          "industry": "Social Media",
+          "companySize": "1000-5000",
+          "achievements": [
+            "Built visual search system serving 400M users",
+            "Improved recommendation CTR by 25%",
+            "Led migration to transformer-based models"
+          ],
+          "responsibilities": [
+            "ML model development",
+            "System design",
+            "Team mentorship"
+          ]
+        },
+        {
+          "company": "Amazon",
+          "title": "ML Engineer",
+          "duration": "2018 - 2021",
+          "durationMonths": 36,
+          "industry": "E-commerce",
+          "companySize": "5000+",
+          "achievements": [
+            "Developed product ranking algorithm",
+            "Built real-time personalization engine"
+          ],
+          "responsibilities": [
+            "ML development",
+            "A/B testing",
+            "Feature engineering"
+          ]
+        }
+      ],
+      "education": [
+        {
+          "institution": "UC Berkeley",
+          "degree": "MS",
+          "field": "Computer Science",
+          "tier": "Tier 1",
+          "year": 2018
+        },
+        {
+          "institution": "Tsinghua University",
+          "degree": "BS",
+          "field": "Computer Science",
+          "tier": "Tier 1",
+          "year": 2016
+        }
+      ],
+      "skills": [
+        {
+          "name": "PyTorch",
+          "proficiency": "Expert",
+          "endorsements": 95,
+          "durationYears": 5,
+          "category": "ML Framework"
+        },
+        {
+          "name": "Python",
+          "proficiency": "Expert",
+          "endorsements": 150,
+          "durationYears": 6,
+          "category": "Programming"
+        },
+        {
+          "name": "FAISS",
+          "proficiency": "Advanced",
+          "endorsements": 45,
+          "durationYears": 3,
+          "category": "Vector Search"
+        },
+        {
+          "name": "Transformer Models",
+          "proficiency": "Expert",
+          "endorsements": 78,
+          "durationYears": 4,
+          "category": "Deep Learning"
+        },
+        {
+          "name": "Recommendation Systems",
+          "proficiency": "Expert",
+          "endorsements": 65,
+          "durationYears": 5,
+          "category": "AI Domain"
+        }
+      ],
+      "certifications": [
+        {
+          "name": "AWS ML Specialty",
+          "issuer": "Amazon",
+          "year": 2022
+        }
+      ],
+      "languages": [
+        {
+          "language": "English",
+          "proficiency": "Fluent"
+        },
+        {
+          "language": "Mandarin",
+          "proficiency": "Native"
+        }
+      ],
+      "signals": {
+        "profileCompleteness": 92,
+        "openToWork": true,
+        "recruiterResponseRate": 85,
+        "avgResponseTimeHours": 8,
+        "profileViews30d": 280,
+        "recruiterSaves30d": 18,
+        "searchAppearances30d": 1100,
+        "githubActivityScore": 82,
+        "interviewCompletionRate": 94,
+        "offerAcceptanceRate": 60,
+        "endorsementsReceived": 320,
+        "noticePeriodDays": 30,
+        "salaryExpectation": "$200K - $260K",
+        "relocationPreference": true,
+        "verifiedEmail": true,
+        "verifiedPhone": true,
+        "linkedinConnected": true,
+        "connectionCount": 1850
+      }
+    },
+    {
+      "name": "Bob Martinez",
+      "title": "Full Stack Engineer",
+      "company": "Shopify",
+      "experience": 4,
+      "location": "Toronto, Canada",
+      "skills": ["React", "Node.js", "TypeScript", "PostgreSQL", "AWS"],
+      "education": [
+        {
+          "school": "University of Toronto",
+          "degree": "BS",
+          "major": "Computer Science"
+        }
+      ],
+      "jobs": [
+        {
+          "employer": "Shopify",
+          "position": "Software Engineer",
+          "dates": "2022 - Present",
+          "highlights": ["Built merchant analytics dashboard", "Improved checkout performance by 30%"]
+        },
+        {
+          "employer": "Startups Inc",
+          "position": "Junior Developer",
+          "dates": "2020 - 2022",
+          "highlights": ["Built customer portal from scratch"]
+        }
+      ]
+    },
+    {
+      "fullName": "Carol Johnson",
+      "professionalHeadline": "AI Research Engineer | NLP & LLMs",
+      "about": "Research engineer specializing in NLP and large language models. Published 5 papers in top-tier venues.",
+      "currentPosition": "Research Engineer",
+      "currentEmployer": "OpenAI",
+      "totalExperience": 7,
+      "region": "San Francisco, CA",
+      "employment": [
+        {
+          "companyName": "OpenAI",
+          "jobTitle": "Research Engineer",
+          "from": "2022",
+          "to": "Present",
+          "accomplishments": ["Led fine-tuning infrastructure", "Published paper on efficient LLM training"]
+        },
+        {
+          "companyName": "Google Research",
+          "jobTitle": "Research Scientist",
+          "from": "2019",
+          "to": "2022",
+          "accomplishments": ["Published 4 papers at NeurIPS/ACL", "Contributed to BERT improvements"]
+        }
+      ],
+      "academics": [
+        {
+          "university": "Stanford University",
+          "qualification": "PhD",
+          "subject": "Computer Science (NLP)",
+          "yearCompleted": 2019
+        },
+        {
+          "university": "MIT",
+          "qualification": "BS",
+          "subject": "Computer Science",
+          "yearCompleted": 2014
+        }
+      ],
+      "expertise": [
+        { "skill": "PyTorch", "level": "Expert", "years": 7 },
+        { "skill": "LLM Training", "level": "Expert", "years": 4 },
+        { "skill": "NLP", "level": "Expert", "years": 7 },
+        { "skill": "Python", "level": "Expert", "years": 8 },
+        { "skill": "Transformer Architecture", "level": "Expert", "years": 5 }
+      ],
+      "metadata": {
+        "profileCompleteness": 95,
+        "openToWork": false,
+        "githubScore": 75,
+        "linkedinConnections": 3200
+      }
+    },
+    {
+      "name": "David Lee",
+      "jobTitle": "Backend Engineer",
+      "employer": "Stripe",
+      "yoe": 5,
+      "city": "New York",
+      "skillset": [
+        { "name": "Go", "proficiency": "Expert" },
+        { "name": "Python", "proficiency": "Advanced" },
+        { "name": "PostgreSQL", "proficiency": "Expert" },
+        { "name": "Kubernetes", "proficiency": "Advanced" },
+        { "name": "AWS", "proficiency": "Expert" }
+      ],
+      "schooling": [
+        { "name": "Columbia University", "degree": "MS", "field": "Computer Science" }
+      ],
+      "positions": [
+        {
+          "company": "Stripe",
+          "title": "Backend Engineer",
+          "period": "2021 - Present",
+          "results": ["Designed payment processing system handling $1B/day", "Reduced API latency by 40%"]
+        },
+        {
+          "company": "Google",
+          "title": "Software Engineer",
+          "period": "2019 - 2021",
+          "results": ["Built data pipeline for Google Ads"]
+        }
+      ],
+      "stats": {
+        "available": true,
+        "noticePeriod": 30,
+        "responseRate": 88,
+        "githubActivity": 90
+      }
+    }
+  ]
+}
